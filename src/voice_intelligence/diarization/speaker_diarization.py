@@ -150,7 +150,8 @@ def diarize_file(item, pipeline):
 
     source_file = item["source_file"]
 
-    audio_path = PROJECT_ROOT / item["output_file"]
+    audio_relative_path = Path(item["output_file"].replace("\\", "/"))
+    audio_path = PROJECT_ROOT / audio_relative_path
 
     if not audio_path.is_file():
         raise FileNotFoundError(
