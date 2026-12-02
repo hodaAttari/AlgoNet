@@ -50,3 +50,7 @@ checkpoints/
 .DS_Store
 Thumbs.db
 
+# Generated audio files
+data/processed/
+data/segments/
+

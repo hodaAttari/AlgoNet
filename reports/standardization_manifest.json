@@ -1,0 +1,221 @@
+{
+  "target_sample_rate": 16000,
+  "target_channels": 1,
+  "target_subtype": "PCM_16",
+  "total_files": 21,
+  "successful": 21,
+  "failed": 0,
+  "records": [
+    {
+      "source_file": "1.m4a",
+      "output_file": "data\\processed\\standardized\\1.wav",
+      "sample_rate": 16000,
+      "channels": 1,
+      "subtype": "PCM_16",
+      "duration_seconds": 754.133,
+      "frames": 12066133,
+      "status": "success"
+    },
+    {
+      "source_file": "10.m4a",
+      "output_file": "data\\processed\\standardized\\10.wav",
+      "sample_rate": 16000,
+      "channels": 1,
+      "subtype": "PCM_16",
+      "duration_seconds": 56.832,
+      "frames": 909312,
+      "status": "success"
+    },
+    {
+      "source_file": "11.m4a",
+      "output_file": "data\\processed\\standardized\\11.wav",
+      "sample_rate": 16000,
+      "channels": 1,
+      "subtype": "PCM_16",
+      "duration_seconds": 232.704,
+      "frames": 3723264,
+      "status": "success"
+    },
+    {
+      "source_file": "12.m4a",
+      "output_file": "data\\processed\\standardized\\12.wav",
+      "sample_rate": 16000,
+      "channels": 1,
+      "subtype": "PCM_16",
+      "duration_seconds": 63.147,
+      "frames": 1010347,
+      "status": "success"
+    },
+    {
+      "source_file": "13.m4a",
+      "output_file": "data\\processed\\standardized\\13.wav",
+      "sample_rate": 16000,
+      "channels": 1,
+      "subtype": "PCM_16",
+      "duration_seconds": 119.552,
+      "frames": 1912832,
+      "status": "success"
+    },
+    {
+      "source_file": "14.m4a",
+      "output_file": "data\\processed\\standardized\\14.wav",
+      "sample_rate": 16000,
+      "channels": 1,
+      "subtype": "PCM_16",
+      "duration_seconds": 90.453,
+      "frames": 1447253,
+      "status": "success"
+    },
+    {
+      "source_file": "15.m4a",
+      "output_file": "data\\processed\\standardized\\15.wav",
+      "sample_rate": 16000,
+      "channels": 1,
+      "subtype": "PCM_16",
+      "duration_seconds": 1143.815,
+      "frames": 18301040,
+      "status": "success"
+    },
+    {
+      "source_file": "16.m4a",
+      "output_file": "data\\processed\\standardized\\16.wav",
+      "sample_rate": 16000,
+      "channels": 1,
+      "subtype": "PCM_16",
+      "duration_seconds": 624.811,
+      "frames": 9996971,
+      "status": "success"
+    },
+    {
+      "source_file": "17.m4a",
+      "output_file": "data\\processed\\standardized\\17.wav",
+      "sample_rate": 16000,
+      "channels": 1,
+      "subtype": "PCM_16",
+      "duration_seconds": 300.715,
+      "frames": 4811435,
+      "status": "success"
+    },
+    {
+      "source_file": "18.mp3",
+      "output_file": "data\\processed\\standardized\\18.wav",
+      "sample_rate": 16000,
+      "channels": 1,
+      "subtype": "PCM_16",
+      "duration_seconds": 1341.277,
+      "frames": 21460440,
+      "status": "success"
+    },
+    {
+      "source_file": "19.ogg",
+      "output_file": "data\\processed\\standardized\\19.wav",
+      "sample_rate": 16000,
+      "channels": 1,
+      "subtype": "PCM_16",
+      "duration_seconds": 312.834,
+      "frames": 5005336,
+      "status": "success"
+    },
+    {
+      "source_file": "2.m4a",
+      "output_file": "data\\processed\\standardized\\2.wav",
+      "sample_rate": 16000,
+      "channels": 1,
+      "subtype": "PCM_16",
+      "duration_seconds": 1540.437,
+      "frames": 24646997,
+      "status": "success"
+    },
+    {
+      "source_file": "20.ogg",
+      "output_file": "data\\processed\\standardized\\20.wav",
+      "sample_rate": 16000,
+      "channels": 1,
+      "subtype": "PCM_16",
+      "duration_seconds": 434.334,
+      "frames": 6949336,
+      "status": "success"
+    },
+    {
+      "source_file": "21.mp3",
+      "output_file": "data\\processed\\standardized\\21.wav",
+      "sample_rate": 16000,
+      "channels": 1,
+      "subtype": "PCM_16",
+      "duration_seconds": 1612.047,
+      "frames": 25792751,
+      "status": "success"
+    },
+    {
+      "source_file": "3.m4a",
+      "output_file": "data\\processed\\standardized\\3.wav",
+      "sample_rate": 16000,
+      "channels": 1,
+      "subtype": "PCM_16",
+      "duration_seconds": 1530.752,
+      "frames": 24492032,
+      "status": "success"
+    },
+    {
+      "source_file": "4.m4a",
+      "output_file": "data\\processed\\standardized\\4.wav",
+      "sample_rate": 16000,
+      "channels": 1,
+      "subtype": "PCM_16",
+      "duration_seconds": 1955.399,
+      "frames": 31286381,
+      "status": "success"
+    },
+    {
+      "source_file": "5.m4a",
+      "output_file": "data\\processed\\standardized\\5.wav",
+      "sample_rate": 16000,
+      "channels": 1,
+      "subtype": "PCM_16",
+      "duration_seconds": 993.301,
+      "frames": 15892821,
+      "status": "success"
+    },
+    {
+      "source_file": "6.m4a",
+      "output_file": "data\\processed\\standardized\\6.wav",
+      "sample_rate": 16000,
+      "channels": 1,
+      "subtype": "PCM_16",
+      "duration_seconds": 1021.013,
+      "frames": 16336213,
+      "status": "success"
+    },
+    {
+      "source_file": "7.m4a",
+      "output_file": "data\\processed\\standardized\\7.wav",
+      "sample_rate": 16000,
+      "channels": 1,
+      "subtype": "PCM_16",
+      "duration_seconds": 746.939,
+      "frames": 11951032,
+      "status": "success"
+    },
+    {
+      "source_file": "8.m4a",
+      "output_file": "data\\processed\\standardized\\8.wav",
+      "sample_rate": 16000,
+      "channels": 1,
+      "subtype": "PCM_16",
+      "duration_seconds": 792.172,
+      "frames": 12674752,
+      "status": "success"
+    },
+    {
+      "source_file": "9.m4a",
+      "output_file": "data\\processed\\standardized\\9.wav",
+      "sample_rate": 16000,
+      "channels": 1,
+      "subtype": "PCM_16",
+      "duration_seconds": 447.866,
+      "frames": 7165864,
+      "status": "success"
+    }
+  ],
+  "errors": []
+}
