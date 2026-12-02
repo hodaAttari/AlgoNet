@@ -236,75 +236,63 @@ streamlit run src/voice_intelligence/dashboard/app.py
 Streamlit will print a local URL (typically `http://localhost:8501`)
 that can be opened in a browser.
 
+
 ## Screenshots
 
-The following screenshots are captured from the running dashboard and
-supplied by the project user.
+All screenshots below are captured from the running AlgoNet dashboard.
 
-### Overview
+### Overview Dashboard
 
 <p align="center">
-<img src="docs/screenshots/01-overview-dashboard.png" alt="AlgoNet dashboard overview" width="100%">
+  <img src="docs/screenshots/01-overview-dashboard.png" alt="AlgoNet Overview Dashboard" width="100%">
 </p>
-<p align="center">
-<em>Dataset KPIs and speaker-attribution summary.</em>
-</p>
+
+<p align="center"><em>Dataset KPIs, audio statistics, and speaker attribution overview.</em></p>
+
 <table>
-<tr>
-<td width="50%">
-<img src="docs/screenshots/02-overview-distributions.png" alt="Language distribution and top global speakers" width="100%">
-<p align="center">
-<em>Language distribution and top global speakers.</em>
-</p>
-</td>
-<td width="50%">
-<img src="docs/screenshots/03-alignment-and-pipeline.png" alt="Alignment status and processing pipeline" width="100%">
-<p align="center">
-<em>Alignment status and processing pipeline.</em>
-</p>
-</td>
-</tr>
-<tr>
-<td colspan="2">
-<img src="docs/screenshots/04-dataset-health.png" alt="Dataset health metrics" width="100%">
-<p align="center">
-<em>Dataset health summary.</em>
-</p>
-</td>
-</tr>
+  <tr>
+    <td width="50%">
+      <img src="docs/screenshots/02-overview-distributions.png" alt="Language Distribution and Global Speakers" width="100%">
+      <p align="center"><em>Language distribution and top global speakers.</em></p>
+    </td>
+    <td width="50%">
+      <img src="docs/screenshots/03-alignment-and-pipeline.png" alt="Alignment Status and Processing Pipeline" width="100%">
+      <p align="center"><em>Speaker alignment and processing pipeline.</em></p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2">
+      <img src="docs/screenshots/04-dataset-health.png" alt="Dataset Health" width="100%">
+      <p align="center"><em>Dataset health and speaker mapping statistics.</em></p>
+    </td>
+  </tr>
 </table>
 
 ### Transcript Explorer
 
+<p align="center">
+  <img src="docs/screenshots/05-transcript-explorer-filters.png" alt="Transcript Explorer Filters" width="100%">
+</p>
+
+<p align="center"><em>Search, filtering, and transcript exploration.</em></p>
+
 <table>
-<tr>
-<td width="50%">
-<img src="docs/screenshots/05-transcript-explorer-filters.png" alt="Transcript Explorer search and filters" width="100%">
-<p align="center">
-<em>Transcript search and interactive filters.</em>
-</p>
-</td>
-<td width="50%">
-<img src="docs/screenshots/06-transcript-segments.png" alt="Transcript segments table" width="100%">
-<p align="center">
-<em>Matching transcript segments.</em>
-</p>
-</td>
-</tr>
-<tr>
-<td width="50%">
-<img src="docs/screenshots/07-segment-details.png" alt="Selected transcript segment details" width="100%">
-<p align="center">
-<em>Selected segment and its full transcript.</em>
-</p>
-</td>
-<td width="50%">
-<img src="docs/screenshots/08-word-level-details.png" alt="Word-level timestamps and speaker attribution" width="100%">
-<p align="center">
-<em>Word timestamps, confidence, speaker IDs, and alignment status.</em>
-</p>
-</td>
-</tr>
+  <tr>
+    <td width="50%">
+      <img src="docs/screenshots/06-transcript-segments.png" alt="Transcript Segments" width="100%">
+      <p align="center"><em>Transcript segments and timestamps.</em></p>
+    </td>
+    <td width="50%">
+      <img src="docs/screenshots/07-segment-details.png" alt="Segment Details" width="100%">
+      <p align="center"><em>Selected segment and full transcript.</em></p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2">
+      <img src="docs/screenshots/08-word-level-details.png" alt="Word Level Details" width="100%">
+      <p align="center"><em>Word timestamps, confidence, speaker attribution, and alignment status.</em></p>
+    </td>
+  </tr>
 </table>
 
 ## Validation
