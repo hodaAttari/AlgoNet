@@ -295,6 +295,47 @@ All screenshots below are captured from the running AlgoNet dashboard.
   </tr>
 </table>
 
+### Speaker Network
+
+The Speaker Network module provides interactive visualizations
+for exploring speaker identities and relationships across
+multiple audio recordings.
+
+#### Network Overview
+
+<p align="center">
+  <img src="docs/screenshots/09-speaker-network-overview.png"
+       alt="Speaker Network Overview" width="100%">
+</p>
+
+<p align="center">
+  <em>Global speaker statistics and cross-file speaker analysis.</em>
+</p>
+
+#### File Relationship Network
+
+<p align="center">
+  <img src="docs/screenshots/10-file-relationship-network.png"
+       alt="File Relationship Network" width="100%">
+</p>
+
+<p align="center">
+  <em>Interactive graph showing relationships between audio files
+  based on shared global speaker identities.</em>
+</p>
+
+#### Speaker Membership Explorer
+
+<p align="center">
+  <img src="docs/screenshots/11-speaker-membership-explorer.png"
+       alt="Speaker Membership Explorer" width="100%">
+</p>
+
+<p align="center">
+  <em>Exploring global speaker memberships and their associated
+  audio recordings.</em>
+</p>
+
 ## Validation
 
 The Phase 8 dashboard integration was validated against the project
