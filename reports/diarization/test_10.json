@@ -1,0 +1,468 @@
+{
+  "model": "pyannote/speaker-diarization-community-1",
+  "total_files": 1,
+  "successful": 1,
+  "failed": 0,
+  "remaining": 0,
+  "records": [
+    {
+      "source_file": "10.m4a",
+      "standardized_file": "data\\processed\\standardized\\10.wav",
+      "duration_seconds": 56.832,
+      "speaker_count": 3,
+      "speakers": [
+        "10_SPEAKER_00",
+        "10_SPEAKER_01",
+        "10_SPEAKER_02"
+      ],
+      "turn_count": 29,
+      "exclusive_turn_count": 26,
+      "processing_seconds": 5.172,
+      "speaker_turns": [
+        {
+          "source_file": "10.m4a",
+          "speaker_label": "SPEAKER_01",
+          "local_speaker_id": "10_SPEAKER_01",
+          "start_seconds": 0.031,
+          "end_seconds": 0.824,
+          "duration_seconds": 0.793
+        },
+        {
+          "source_file": "10.m4a",
+          "speaker_label": "SPEAKER_00",
+          "local_speaker_id": "10_SPEAKER_00",
+          "start_seconds": 1.6,
+          "end_seconds": 2.191,
+          "duration_seconds": 0.591
+        },
+        {
+          "source_file": "10.m4a",
+          "speaker_label": "SPEAKER_01",
+          "local_speaker_id": "10_SPEAKER_01",
+          "start_seconds": 3.44,
+          "end_seconds": 4.317,
+          "duration_seconds": 0.877
+        },
+        {
+          "source_file": "10.m4a",
+          "speaker_label": "SPEAKER_00",
+          "local_speaker_id": "10_SPEAKER_00",
+          "start_seconds": 4.84,
+          "end_seconds": 5.903,
+          "duration_seconds": 1.063
+        },
+        {
+          "source_file": "10.m4a",
+          "speaker_label": "SPEAKER_00",
+          "local_speaker_id": "10_SPEAKER_00",
+          "start_seconds": 6.95,
+          "end_seconds": 8.587,
+          "duration_seconds": 1.637
+        },
+        {
+          "source_file": "10.m4a",
+          "speaker_label": "SPEAKER_00",
+          "local_speaker_id": "10_SPEAKER_00",
+          "start_seconds": 9.65,
+          "end_seconds": 11.489,
+          "duration_seconds": 1.839
+        },
+        {
+          "source_file": "10.m4a",
+          "speaker_label": "SPEAKER_00",
+          "local_speaker_id": "10_SPEAKER_00",
+          "start_seconds": 11.658,
+          "end_seconds": 12.417,
+          "duration_seconds": 0.759
+        },
+        {
+          "source_file": "10.m4a",
+          "speaker_label": "SPEAKER_01",
+          "local_speaker_id": "10_SPEAKER_01",
+          "start_seconds": 12.417,
+          "end_seconds": 13.092,
+          "duration_seconds": 0.675
+        },
+        {
+          "source_file": "10.m4a",
+          "speaker_label": "SPEAKER_01",
+          "local_speaker_id": "10_SPEAKER_01",
+          "start_seconds": 13.683,
+          "end_seconds": 14.408,
+          "duration_seconds": 0.725
+        },
+        {
+          "source_file": "10.m4a",
+          "speaker_label": "SPEAKER_00",
+          "local_speaker_id": "10_SPEAKER_00",
+          "start_seconds": 14.408,
+          "end_seconds": 15.303,
+          "duration_seconds": 0.895
+        },
+        {
+          "source_file": "10.m4a",
+          "speaker_label": "SPEAKER_01",
+          "local_speaker_id": "10_SPEAKER_01",
+          "start_seconds": 17.969,
+          "end_seconds": 20.872,
+          "duration_seconds": 2.903
+        },
+        {
+          "source_file": "10.m4a",
+          "speaker_label": "SPEAKER_00",
+          "local_speaker_id": "10_SPEAKER_00",
+          "start_seconds": 20.872,
+          "end_seconds": 25.529,
+          "duration_seconds": 4.657
+        },
+        {
+          "source_file": "10.m4a",
+          "speaker_label": "SPEAKER_01",
+          "local_speaker_id": "10_SPEAKER_01",
+          "start_seconds": 26.153,
+          "end_seconds": 26.305,
+          "duration_seconds": 0.152
+        },
+        {
+          "source_file": "10.m4a",
+          "speaker_label": "SPEAKER_01",
+          "local_speaker_id": "10_SPEAKER_01",
+          "start_seconds": 26.963,
+          "end_seconds": 27.031,
+          "duration_seconds": 0.068
+        },
+        {
+          "source_file": "10.m4a",
+          "speaker_label": "SPEAKER_00",
+          "local_speaker_id": "10_SPEAKER_00",
+          "start_seconds": 27.875,
+          "end_seconds": 27.892,
+          "duration_seconds": 0.017
+        },
+        {
+          "source_file": "10.m4a",
+          "speaker_label": "SPEAKER_01",
+          "local_speaker_id": "10_SPEAKER_01",
+          "start_seconds": 27.892,
+          "end_seconds": 28.921,
+          "duration_seconds": 1.029
+        },
+        {
+          "source_file": "10.m4a",
+          "speaker_label": "SPEAKER_00",
+          "local_speaker_id": "10_SPEAKER_00",
+          "start_seconds": 28.01,
+          "end_seconds": 28.617,
+          "duration_seconds": 0.607
+        },
+        {
+          "source_file": "10.m4a",
+          "speaker_label": "SPEAKER_02",
+          "local_speaker_id": "10_SPEAKER_02",
+          "start_seconds": 28.617,
+          "end_seconds": 28.87,
+          "duration_seconds": 0.253
+        },
+        {
+          "source_file": "10.m4a",
+          "speaker_label": "SPEAKER_00",
+          "local_speaker_id": "10_SPEAKER_00",
+          "start_seconds": 28.87,
+          "end_seconds": 28.972,
+          "duration_seconds": 0.102
+        },
+        {
+          "source_file": "10.m4a",
+          "speaker_label": "SPEAKER_02",
+          "local_speaker_id": "10_SPEAKER_02",
+          "start_seconds": 28.921,
+          "end_seconds": 33.612,
+          "duration_seconds": 4.691
+        },
+        {
+          "source_file": "10.m4a",
+          "speaker_label": "SPEAKER_01",
+          "local_speaker_id": "10_SPEAKER_01",
+          "start_seconds": 28.972,
+          "end_seconds": 29.714,
+          "duration_seconds": 0.742
+        },
+        {
+          "source_file": "10.m4a",
+          "speaker_label": "SPEAKER_01",
+          "local_speaker_id": "10_SPEAKER_01",
+          "start_seconds": 33.612,
+          "end_seconds": 34.152,
+          "duration_seconds": 0.54
+        },
+        {
+          "source_file": "10.m4a",
+          "speaker_label": "SPEAKER_00",
+          "local_speaker_id": "10_SPEAKER_00",
+          "start_seconds": 35.907,
+          "end_seconds": 42.235,
+          "duration_seconds": 6.328
+        },
+        {
+          "source_file": "10.m4a",
+          "speaker_label": "SPEAKER_01",
+          "local_speaker_id": "10_SPEAKER_01",
+          "start_seconds": 43.568,
+          "end_seconds": 48.158,
+          "duration_seconds": 4.59
+        },
+        {
+          "source_file": "10.m4a",
+          "speaker_label": "SPEAKER_01",
+          "local_speaker_id": "10_SPEAKER_01",
+          "start_seconds": 49.475,
+          "end_seconds": 49.492,
+          "duration_seconds": 0.017
+        },
+        {
+          "source_file": "10.m4a",
+          "speaker_label": "SPEAKER_02",
+          "local_speaker_id": "10_SPEAKER_02",
+          "start_seconds": 49.492,
+          "end_seconds": 49.627,
+          "duration_seconds": 0.135
+        },
+        {
+          "source_file": "10.m4a",
+          "speaker_label": "SPEAKER_01",
+          "local_speaker_id": "10_SPEAKER_01",
+          "start_seconds": 49.627,
+          "end_seconds": 50.673,
+          "duration_seconds": 1.046
+        },
+        {
+          "source_file": "10.m4a",
+          "speaker_label": "SPEAKER_02",
+          "local_speaker_id": "10_SPEAKER_02",
+          "start_seconds": 50.673,
+          "end_seconds": 51.145,
+          "duration_seconds": 0.472
+        },
+        {
+          "source_file": "10.m4a",
+          "speaker_label": "SPEAKER_01",
+          "local_speaker_id": "10_SPEAKER_01",
+          "start_seconds": 51.803,
+          "end_seconds": 53.491,
+          "duration_seconds": 1.688
+        }
+      ],
+      "exclusive_speaker_turns": [
+        {
+          "source_file": "10.m4a",
+          "speaker_label": "SPEAKER_01",
+          "local_speaker_id": "10_SPEAKER_01",
+          "start_seconds": 0.031,
+          "end_seconds": 0.824,
+          "duration_seconds": 0.793
+        },
+        {
+          "source_file": "10.m4a",
+          "speaker_label": "SPEAKER_00",
+          "local_speaker_id": "10_SPEAKER_00",
+          "start_seconds": 1.6,
+          "end_seconds": 2.191,
+          "duration_seconds": 0.591
+        },
+        {
+          "source_file": "10.m4a",
+          "speaker_label": "SPEAKER_01",
+          "local_speaker_id": "10_SPEAKER_01",
+          "start_seconds": 3.44,
+          "end_seconds": 4.317,
+          "duration_seconds": 0.877
+        },
+        {
+          "source_file": "10.m4a",
+          "speaker_label": "SPEAKER_00",
+          "local_speaker_id": "10_SPEAKER_00",
+          "start_seconds": 4.84,
+          "end_seconds": 5.903,
+          "duration_seconds": 1.063
+        },
+        {
+          "source_file": "10.m4a",
+          "speaker_label": "SPEAKER_00",
+          "local_speaker_id": "10_SPEAKER_00",
+          "start_seconds": 6.95,
+          "end_seconds": 8.587,
+          "duration_seconds": 1.637
+        },
+        {
+          "source_file": "10.m4a",
+          "speaker_label": "SPEAKER_00",
+          "local_speaker_id": "10_SPEAKER_00",
+          "start_seconds": 9.65,
+          "end_seconds": 11.489,
+          "duration_seconds": 1.839
+        },
+        {
+          "source_file": "10.m4a",
+          "speaker_label": "SPEAKER_00",
+          "local_speaker_id": "10_SPEAKER_00",
+          "start_seconds": 11.658,
+          "end_seconds": 12.417,
+          "duration_seconds": 0.759
+        },
+        {
+          "source_file": "10.m4a",
+          "speaker_label": "SPEAKER_01",
+          "local_speaker_id": "10_SPEAKER_01",
+          "start_seconds": 12.417,
+          "end_seconds": 13.092,
+          "duration_seconds": 0.675
+        },
+        {
+          "source_file": "10.m4a",
+          "speaker_label": "SPEAKER_01",
+          "local_speaker_id": "10_SPEAKER_01",
+          "start_seconds": 13.683,
+          "end_seconds": 14.408,
+          "duration_seconds": 0.725
+        },
+        {
+          "source_file": "10.m4a",
+          "speaker_label": "SPEAKER_00",
+          "local_speaker_id": "10_SPEAKER_00",
+          "start_seconds": 14.408,
+          "end_seconds": 15.303,
+          "duration_seconds": 0.895
+        },
+        {
+          "source_file": "10.m4a",
+          "speaker_label": "SPEAKER_01",
+          "local_speaker_id": "10_SPEAKER_01",
+          "start_seconds": 17.969,
+          "end_seconds": 20.872,
+          "duration_seconds": 2.903
+        },
+        {
+          "source_file": "10.m4a",
+          "speaker_label": "SPEAKER_00",
+          "local_speaker_id": "10_SPEAKER_00",
+          "start_seconds": 20.872,
+          "end_seconds": 25.529,
+          "duration_seconds": 4.657
+        },
+        {
+          "source_file": "10.m4a",
+          "speaker_label": "SPEAKER_01",
+          "local_speaker_id": "10_SPEAKER_01",
+          "start_seconds": 26.153,
+          "end_seconds": 26.305,
+          "duration_seconds": 0.152
+        },
+        {
+          "source_file": "10.m4a",
+          "speaker_label": "SPEAKER_01",
+          "local_speaker_id": "10_SPEAKER_01",
+          "start_seconds": 26.963,
+          "end_seconds": 27.031,
+          "duration_seconds": 0.068
+        },
+        {
+          "source_file": "10.m4a",
+          "speaker_label": "SPEAKER_00",
+          "local_speaker_id": "10_SPEAKER_00",
+          "start_seconds": 27.875,
+          "end_seconds": 27.892,
+          "duration_seconds": 0.017
+        },
+        {
+          "source_file": "10.m4a",
+          "speaker_label": "SPEAKER_01",
+          "local_speaker_id": "10_SPEAKER_01",
+          "start_seconds": 27.892,
+          "end_seconds": 28.87,
+          "duration_seconds": 0.978
+        },
+        {
+          "source_file": "10.m4a",
+          "speaker_label": "SPEAKER_00",
+          "local_speaker_id": "10_SPEAKER_00",
+          "start_seconds": 28.87,
+          "end_seconds": 28.921,
+          "duration_seconds": 0.051
+        },
+        {
+          "source_file": "10.m4a",
+          "speaker_label": "SPEAKER_02",
+          "local_speaker_id": "10_SPEAKER_02",
+          "start_seconds": 28.921,
+          "end_seconds": 33.612,
+          "duration_seconds": 4.691
+        },
+        {
+          "source_file": "10.m4a",
+          "speaker_label": "SPEAKER_01",
+          "local_speaker_id": "10_SPEAKER_01",
+          "start_seconds": 33.612,
+          "end_seconds": 34.152,
+          "duration_seconds": 0.54
+        },
+        {
+          "source_file": "10.m4a",
+          "speaker_label": "SPEAKER_00",
+          "local_speaker_id": "10_SPEAKER_00",
+          "start_seconds": 35.907,
+          "end_seconds": 42.235,
+          "duration_seconds": 6.328
+        },
+        {
+          "source_file": "10.m4a",
+          "speaker_label": "SPEAKER_01",
+          "local_speaker_id": "10_SPEAKER_01",
+          "start_seconds": 43.568,
+          "end_seconds": 48.158,
+          "duration_seconds": 4.59
+        },
+        {
+          "source_file": "10.m4a",
+          "speaker_label": "SPEAKER_01",
+          "local_speaker_id": "10_SPEAKER_01",
+          "start_seconds": 49.475,
+          "end_seconds": 49.492,
+          "duration_seconds": 0.017
+        },
+        {
+          "source_file": "10.m4a",
+          "speaker_label": "SPEAKER_02",
+          "local_speaker_id": "10_SPEAKER_02",
+          "start_seconds": 49.492,
+          "end_seconds": 49.627,
+          "duration_seconds": 0.135
+        },
+        {
+          "source_file": "10.m4a",
+          "speaker_label": "SPEAKER_01",
+          "local_speaker_id": "10_SPEAKER_01",
+          "start_seconds": 49.627,
+          "end_seconds": 50.673,
+          "duration_seconds": 1.046
+        },
+        {
+          "source_file": "10.m4a",
+          "speaker_label": "SPEAKER_02",
+          "local_speaker_id": "10_SPEAKER_02",
+          "start_seconds": 50.673,
+          "end_seconds": 51.145,
+          "duration_seconds": 0.472
+        },
+        {
+          "source_file": "10.m4a",
+          "speaker_label": "SPEAKER_01",
+          "local_speaker_id": "10_SPEAKER_01",
+          "start_seconds": 51.803,
+          "end_seconds": 53.491,
+          "duration_seconds": 1.688
+        }
+      ]
+    }
+  ],
+  "errors": []
+}
