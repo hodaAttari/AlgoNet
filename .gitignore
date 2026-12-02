@@ -2,34 +2,28 @@
 # Python
 __pycache__/
 *.py[cod]
+*.egg-info/
 
-# Virtual environments
+# Virtual Environment
 .venv/
-venv/
-env/
 
 # Jupyter
 .ipynb_checkpoints/
 
-# Environment variables and secrets
+# Testing and linting
+.pytest_cache/
+.ruff_cache/
+
+# Environment variables
 .env
-.env.*
 
-# Data
-data/raw/
-data/processed/
-
-# Model checkpoints and artifacts
+# Generated artifacts
 artifacts/
-checkpoints/
-*.pt
-*.pth
-*.ckpt
-*.h5
-*.pkl
+data/processed/
 
 # IDE
 .vscode/
+.idea/
 
 # OS
 .DS_Store
