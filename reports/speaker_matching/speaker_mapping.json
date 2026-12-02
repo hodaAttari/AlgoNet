@@ -1,0 +1,1232 @@
+{
+  "model": "ECAPA-TDNN",
+  "method": "Constrained Complete-Link Agglomerative Clustering",
+  "threshold": 0.9,
+  "total_local_speakers": 75,
+  "total_global_speakers": 68,
+  "clusters": [
+    {
+      "global_speaker_id": "GLOBAL_SPEAKER_001",
+      "member_count": 1,
+      "source_files": [
+        "10.m4a"
+      ],
+      "min_internal_similarity": null,
+      "mean_internal_similarity": null,
+      "members": [
+        {
+          "speaker_id": "10_SPEAKER_00",
+          "source_file": "10.m4a",
+          "embedding_count": 4,
+          "speech_seconds": 17.837
+        }
+      ]
+    },
+    {
+      "global_speaker_id": "GLOBAL_SPEAKER_002",
+      "member_count": 1,
+      "source_files": [
+        "10.m4a"
+      ],
+      "min_internal_similarity": null,
+      "mean_internal_similarity": null,
+      "members": [
+        {
+          "speaker_id": "10_SPEAKER_01",
+          "source_file": "10.m4a",
+          "embedding_count": 3,
+          "speech_seconds": 15.0
+        }
+      ]
+    },
+    {
+      "global_speaker_id": "GLOBAL_SPEAKER_003",
+      "member_count": 1,
+      "source_files": [
+        "10.m4a"
+      ],
+      "min_internal_similarity": null,
+      "mean_internal_similarity": null,
+      "members": [
+        {
+          "speaker_id": "10_SPEAKER_02",
+          "source_file": "10.m4a",
+          "embedding_count": 1,
+          "speech_seconds": 5.0
+        }
+      ]
+    },
+    {
+      "global_speaker_id": "GLOBAL_SPEAKER_004",
+      "member_count": 1,
+      "source_files": [
+        "11.m4a"
+      ],
+      "min_internal_similarity": null,
+      "mean_internal_similarity": null,
+      "members": [
+        {
+          "speaker_id": "11_SPEAKER_00",
+          "source_file": "11.m4a",
+          "embedding_count": 29,
+          "speech_seconds": 143.287
+        }
+      ],
+      "review_status": "uncertain_manual_split"
+    },
+    {
+      "global_speaker_id": "GLOBAL_SPEAKER_005",
+      "member_count": 2,
+      "source_files": [
+        "11.m4a",
+        "9.m4a"
+      ],
+      "min_internal_similarity": 0.908574,
+      "mean_internal_similarity": 0.908574,
+      "members": [
+        {
+          "speaker_id": "11_SPEAKER_01",
+          "source_file": "11.m4a",
+          "embedding_count": 13,
+          "speech_seconds": 62.827
+        },
+        {
+          "speaker_id": "9_SPEAKER_02",
+          "source_file": "9.m4a",
+          "embedding_count": 29,
+          "speech_seconds": 145.0
+        }
+      ]
+    },
+    {
+      "global_speaker_id": "GLOBAL_SPEAKER_006",
+      "member_count": 1,
+      "source_files": [
+        "12.m4a"
+      ],
+      "min_internal_similarity": null,
+      "mean_internal_similarity": null,
+      "members": [
+        {
+          "speaker_id": "12_SPEAKER_00",
+          "source_file": "12.m4a",
+          "embedding_count": 6,
+          "speech_seconds": 30.0
+        }
+      ]
+    },
+    {
+      "global_speaker_id": "GLOBAL_SPEAKER_007",
+      "member_count": 1,
+      "source_files": [
+        "12.m4a"
+      ],
+      "min_internal_similarity": null,
+      "mean_internal_similarity": null,
+      "members": [
+        {
+          "speaker_id": "12_SPEAKER_01",
+          "source_file": "12.m4a",
+          "embedding_count": 3,
+          "speech_seconds": 14.177
+        }
+      ]
+    },
+    {
+      "global_speaker_id": "GLOBAL_SPEAKER_008",
+      "member_count": 1,
+      "source_files": [
+        "13.m4a"
+      ],
+      "min_internal_similarity": null,
+      "mean_internal_similarity": null,
+      "members": [
+        {
+          "speaker_id": "13_SPEAKER_00",
+          "source_file": "13.m4a",
+          "embedding_count": 16,
+          "speech_seconds": 80.0
+        }
+      ]
+    },
+    {
+      "global_speaker_id": "GLOBAL_SPEAKER_009",
+      "member_count": 1,
+      "source_files": [
+        "14.m4a"
+      ],
+      "min_internal_similarity": null,
+      "mean_internal_similarity": null,
+      "members": [
+        {
+          "speaker_id": "14_SPEAKER_00",
+          "source_file": "14.m4a",
+          "embedding_count": 2,
+          "speech_seconds": 10.0
+        }
+      ]
+    },
+    {
+      "global_speaker_id": "GLOBAL_SPEAKER_010",
+      "member_count": 1,
+      "source_files": [
+        "14.m4a"
+      ],
+      "min_internal_similarity": null,
+      "mean_internal_similarity": null,
+      "members": [
+        {
+          "speaker_id": "14_SPEAKER_01",
+          "source_file": "14.m4a",
+          "embedding_count": 12,
+          "speech_seconds": 60.0
+        }
+      ]
+    },
+    {
+      "global_speaker_id": "GLOBAL_SPEAKER_011",
+      "member_count": 1,
+      "source_files": [
+        "15.m4a"
+      ],
+      "min_internal_similarity": null,
+      "mean_internal_similarity": null,
+      "members": [
+        {
+          "speaker_id": "15_SPEAKER_00",
+          "source_file": "15.m4a",
+          "embedding_count": 5,
+          "speech_seconds": 25.0
+        }
+      ]
+    },
+    {
+      "global_speaker_id": "GLOBAL_SPEAKER_012",
+      "member_count": 1,
+      "source_files": [
+        "15.m4a"
+      ],
+      "min_internal_similarity": null,
+      "mean_internal_similarity": null,
+      "members": [
+        {
+          "speaker_id": "15_SPEAKER_01",
+          "source_file": "15.m4a",
+          "embedding_count": 38,
+          "speech_seconds": 190.0
+        }
+      ]
+    },
+    {
+      "global_speaker_id": "GLOBAL_SPEAKER_013",
+      "member_count": 1,
+      "source_files": [
+        "15.m4a"
+      ],
+      "min_internal_similarity": null,
+      "mean_internal_similarity": null,
+      "members": [
+        {
+          "speaker_id": "15_SPEAKER_02",
+          "source_file": "15.m4a",
+          "embedding_count": 35,
+          "speech_seconds": 173.538
+        }
+      ],
+      "review_status": "uncertain_manual_split"
+    },
+    {
+      "global_speaker_id": "GLOBAL_SPEAKER_014",
+      "member_count": 3,
+      "source_files": [
+        "15.m4a",
+        "2.m4a",
+        "5.m4a"
+      ],
+      "min_internal_similarity": 0.91333,
+      "mean_internal_similarity": 0.91724,
+      "members": [
+        {
+          "speaker_id": "15_SPEAKER_03",
+          "source_file": "15.m4a",
+          "embedding_count": 13,
+          "speech_seconds": 63.521
+        },
+        {
+          "speaker_id": "2_SPEAKER_01",
+          "source_file": "2.m4a",
+          "embedding_count": 117,
+          "speech_seconds": 585.0
+        },
+        {
+          "speaker_id": "5_SPEAKER_04",
+          "source_file": "5.m4a",
+          "embedding_count": 58,
+          "speech_seconds": 287.5
+        }
+      ]
+    },
+    {
+      "global_speaker_id": "GLOBAL_SPEAKER_015",
+      "member_count": 1,
+      "source_files": [
+        "15.m4a"
+      ],
+      "min_internal_similarity": null,
+      "mean_internal_similarity": null,
+      "members": [
+        {
+          "speaker_id": "15_SPEAKER_04",
+          "source_file": "15.m4a",
+          "embedding_count": 14,
+          "speech_seconds": 68.124
+        }
+      ]
+    },
+    {
+      "global_speaker_id": "GLOBAL_SPEAKER_016",
+      "member_count": 1,
+      "source_files": [
+        "15.m4a"
+      ],
+      "min_internal_similarity": null,
+      "mean_internal_similarity": null,
+      "members": [
+        {
+          "speaker_id": "15_SPEAKER_05",
+          "source_file": "15.m4a",
+          "embedding_count": 38,
+          "speech_seconds": 187.582
+        }
+      ]
+    },
+    {
+      "global_speaker_id": "GLOBAL_SPEAKER_017",
+      "member_count": 1,
+      "source_files": [
+        "15.m4a"
+      ],
+      "min_internal_similarity": null,
+      "mean_internal_similarity": null,
+      "members": [
+        {
+          "speaker_id": "15_SPEAKER_06",
+          "source_file": "15.m4a",
+          "embedding_count": 28,
+          "speech_seconds": 138.545
+        }
+      ]
+    },
+    {
+      "global_speaker_id": "GLOBAL_SPEAKER_018",
+      "member_count": 1,
+      "source_files": [
+        "15.m4a"
+      ],
+      "min_internal_similarity": null,
+      "mean_internal_similarity": null,
+      "members": [
+        {
+          "speaker_id": "15_SPEAKER_07",
+          "source_file": "15.m4a",
+          "embedding_count": 12,
+          "speech_seconds": 57.898
+        }
+      ]
+    },
+    {
+      "global_speaker_id": "GLOBAL_SPEAKER_019",
+      "member_count": 1,
+      "source_files": [
+        "16.m4a"
+      ],
+      "min_internal_similarity": null,
+      "mean_internal_similarity": null,
+      "members": [
+        {
+          "speaker_id": "16_SPEAKER_00",
+          "source_file": "16.m4a",
+          "embedding_count": 27,
+          "speech_seconds": 134.815
+        }
+      ]
+    },
+    {
+      "global_speaker_id": "GLOBAL_SPEAKER_020",
+      "member_count": 1,
+      "source_files": [
+        "16.m4a"
+      ],
+      "min_internal_similarity": null,
+      "mean_internal_similarity": null,
+      "members": [
+        {
+          "speaker_id": "16_SPEAKER_01",
+          "source_file": "16.m4a",
+          "embedding_count": 51,
+          "speech_seconds": 255.0
+        }
+      ]
+    },
+    {
+      "global_speaker_id": "GLOBAL_SPEAKER_021",
+      "member_count": 1,
+      "source_files": [
+        "16.m4a"
+      ],
+      "min_internal_similarity": null,
+      "mean_internal_similarity": null,
+      "members": [
+        {
+          "speaker_id": "16_SPEAKER_02",
+          "source_file": "16.m4a",
+          "embedding_count": 11,
+          "speech_seconds": 55.0
+        }
+      ]
+    },
+    {
+      "global_speaker_id": "GLOBAL_SPEAKER_022",
+      "member_count": 1,
+      "source_files": [
+        "17.m4a"
+      ],
+      "min_internal_similarity": null,
+      "mean_internal_similarity": null,
+      "members": [
+        {
+          "speaker_id": "17_SPEAKER_00",
+          "source_file": "17.m4a",
+          "embedding_count": 6,
+          "speech_seconds": 30.0
+        }
+      ]
+    },
+    {
+      "global_speaker_id": "GLOBAL_SPEAKER_023",
+      "member_count": 1,
+      "source_files": [
+        "17.m4a"
+      ],
+      "min_internal_similarity": null,
+      "mean_internal_similarity": null,
+      "members": [
+        {
+          "speaker_id": "17_SPEAKER_01",
+          "source_file": "17.m4a",
+          "embedding_count": 14,
+          "speech_seconds": 70.0
+        }
+      ]
+    },
+    {
+      "global_speaker_id": "GLOBAL_SPEAKER_024",
+      "member_count": 1,
+      "source_files": [
+        "17.m4a"
+      ],
+      "min_internal_similarity": null,
+      "mean_internal_similarity": null,
+      "members": [
+        {
+          "speaker_id": "17_SPEAKER_02",
+          "source_file": "17.m4a",
+          "embedding_count": 8,
+          "speech_seconds": 39.066
+        }
+      ]
+    },
+    {
+      "global_speaker_id": "GLOBAL_SPEAKER_025",
+      "member_count": 1,
+      "source_files": [
+        "17.m4a"
+      ],
+      "min_internal_similarity": null,
+      "mean_internal_similarity": null,
+      "members": [
+        {
+          "speaker_id": "17_SPEAKER_03",
+          "source_file": "17.m4a",
+          "embedding_count": 6,
+          "speech_seconds": 29.245
+        }
+      ]
+    },
+    {
+      "global_speaker_id": "GLOBAL_SPEAKER_026",
+      "member_count": 1,
+      "source_files": [
+        "18.mp3"
+      ],
+      "min_internal_similarity": null,
+      "mean_internal_similarity": null,
+      "members": [
+        {
+          "speaker_id": "18_SPEAKER_00",
+          "source_file": "18.mp3",
+          "embedding_count": 8,
+          "speech_seconds": 40.0
+        }
+      ]
+    },
+    {
+      "global_speaker_id": "GLOBAL_SPEAKER_027",
+      "member_count": 1,
+      "source_files": [
+        "18.mp3"
+      ],
+      "min_internal_similarity": null,
+      "mean_internal_similarity": null,
+      "members": [
+        {
+          "speaker_id": "18_SPEAKER_01",
+          "source_file": "18.mp3",
+          "embedding_count": 33,
+          "speech_seconds": 164.039
+        }
+      ]
+    },
+    {
+      "global_speaker_id": "GLOBAL_SPEAKER_028",
+      "member_count": 1,
+      "source_files": [
+        "18.mp3"
+      ],
+      "min_internal_similarity": null,
+      "mean_internal_similarity": null,
+      "members": [
+        {
+          "speaker_id": "18_SPEAKER_02",
+          "source_file": "18.mp3",
+          "embedding_count": 73,
+          "speech_seconds": 364.5
+        }
+      ]
+    },
+    {
+      "global_speaker_id": "GLOBAL_SPEAKER_029",
+      "member_count": 1,
+      "source_files": [
+        "18.mp3"
+      ],
+      "min_internal_similarity": null,
+      "mean_internal_similarity": null,
+      "members": [
+        {
+          "speaker_id": "18_SPEAKER_03",
+          "source_file": "18.mp3",
+          "embedding_count": 70,
+          "speech_seconds": 350.0
+        }
+      ]
+    },
+    {
+      "global_speaker_id": "GLOBAL_SPEAKER_030",
+      "member_count": 1,
+      "source_files": [
+        "18.mp3"
+      ],
+      "min_internal_similarity": null,
+      "mean_internal_similarity": null,
+      "members": [
+        {
+          "speaker_id": "18_SPEAKER_04",
+          "source_file": "18.mp3",
+          "embedding_count": 63,
+          "speech_seconds": 315.0
+        }
+      ]
+    },
+    {
+      "global_speaker_id": "GLOBAL_SPEAKER_031",
+      "member_count": 1,
+      "source_files": [
+        "19.ogg"
+      ],
+      "min_internal_similarity": null,
+      "mean_internal_similarity": null,
+      "members": [
+        {
+          "speaker_id": "19_SPEAKER_00",
+          "source_file": "19.ogg",
+          "embedding_count": 48,
+          "speech_seconds": 240.0
+        }
+      ]
+    },
+    {
+      "global_speaker_id": "GLOBAL_SPEAKER_032",
+      "member_count": 1,
+      "source_files": [
+        "1.m4a"
+      ],
+      "min_internal_similarity": null,
+      "mean_internal_similarity": null,
+      "members": [
+        {
+          "speaker_id": "1_SPEAKER_00",
+          "source_file": "1.m4a",
+          "embedding_count": 37,
+          "speech_seconds": 185.0
+        }
+      ]
+    },
+    {
+      "global_speaker_id": "GLOBAL_SPEAKER_033",
+      "member_count": 1,
+      "source_files": [
+        "1.m4a"
+      ],
+      "min_internal_similarity": null,
+      "mean_internal_similarity": null,
+      "members": [
+        {
+          "speaker_id": "1_SPEAKER_01",
+          "source_file": "1.m4a",
+          "embedding_count": 13,
+          "speech_seconds": 65.0
+        }
+      ]
+    },
+    {
+      "global_speaker_id": "GLOBAL_SPEAKER_034",
+      "member_count": 1,
+      "source_files": [
+        "20.ogg"
+      ],
+      "min_internal_similarity": null,
+      "mean_internal_similarity": null,
+      "members": [
+        {
+          "speaker_id": "20_SPEAKER_00",
+          "source_file": "20.ogg",
+          "embedding_count": 65,
+          "speech_seconds": 325.0
+        }
+      ]
+    },
+    {
+      "global_speaker_id": "GLOBAL_SPEAKER_035",
+      "member_count": 1,
+      "source_files": [
+        "21.mp3"
+      ],
+      "min_internal_similarity": null,
+      "mean_internal_similarity": null,
+      "members": [
+        {
+          "speaker_id": "21_SPEAKER_00",
+          "source_file": "21.mp3",
+          "embedding_count": 1,
+          "speech_seconds": 3.645
+        }
+      ]
+    },
+    {
+      "global_speaker_id": "GLOBAL_SPEAKER_036",
+      "member_count": 1,
+      "source_files": [
+        "21.mp3"
+      ],
+      "min_internal_similarity": null,
+      "mean_internal_similarity": null,
+      "members": [
+        {
+          "speaker_id": "21_SPEAKER_01",
+          "source_file": "21.mp3",
+          "embedding_count": 4,
+          "speech_seconds": 19.727
+        }
+      ]
+    },
+    {
+      "global_speaker_id": "GLOBAL_SPEAKER_037",
+      "member_count": 1,
+      "source_files": [
+        "21.mp3"
+      ],
+      "min_internal_similarity": null,
+      "mean_internal_similarity": null,
+      "members": [
+        {
+          "speaker_id": "21_SPEAKER_02",
+          "source_file": "21.mp3",
+          "embedding_count": 33,
+          "speech_seconds": 165.0
+        }
+      ]
+    },
+    {
+      "global_speaker_id": "GLOBAL_SPEAKER_038",
+      "member_count": 1,
+      "source_files": [
+        "21.mp3"
+      ],
+      "min_internal_similarity": null,
+      "mean_internal_similarity": null,
+      "members": [
+        {
+          "speaker_id": "21_SPEAKER_03",
+          "source_file": "21.mp3",
+          "embedding_count": 33,
+          "speech_seconds": 165.0
+        }
+      ]
+    },
+    {
+      "global_speaker_id": "GLOBAL_SPEAKER_039",
+      "member_count": 1,
+      "source_files": [
+        "21.mp3"
+      ],
+      "min_internal_similarity": null,
+      "mean_internal_similarity": null,
+      "members": [
+        {
+          "speaker_id": "21_SPEAKER_04",
+          "source_file": "21.mp3",
+          "embedding_count": 11,
+          "speech_seconds": 55.0
+        }
+      ]
+    },
+    {
+      "global_speaker_id": "GLOBAL_SPEAKER_040",
+      "member_count": 1,
+      "source_files": [
+        "21.mp3"
+      ],
+      "min_internal_similarity": null,
+      "mean_internal_similarity": null,
+      "members": [
+        {
+          "speaker_id": "21_SPEAKER_05",
+          "source_file": "21.mp3",
+          "embedding_count": 17,
+          "speech_seconds": 85.0
+        }
+      ]
+    },
+    {
+      "global_speaker_id": "GLOBAL_SPEAKER_041",
+      "member_count": 1,
+      "source_files": [
+        "21.mp3"
+      ],
+      "min_internal_similarity": null,
+      "mean_internal_similarity": null,
+      "members": [
+        {
+          "speaker_id": "21_SPEAKER_06",
+          "source_file": "21.mp3",
+          "embedding_count": 17,
+          "speech_seconds": 84.766
+        }
+      ]
+    },
+    {
+      "global_speaker_id": "GLOBAL_SPEAKER_042",
+      "member_count": 1,
+      "source_files": [
+        "21.mp3"
+      ],
+      "min_internal_similarity": null,
+      "mean_internal_similarity": null,
+      "members": [
+        {
+          "speaker_id": "21_SPEAKER_07",
+          "source_file": "21.mp3",
+          "embedding_count": 14,
+          "speech_seconds": 70.0
+        }
+      ]
+    },
+    {
+      "global_speaker_id": "GLOBAL_SPEAKER_043",
+      "member_count": 1,
+      "source_files": [
+        "21.mp3"
+      ],
+      "min_internal_similarity": null,
+      "mean_internal_similarity": null,
+      "members": [
+        {
+          "speaker_id": "21_SPEAKER_08",
+          "source_file": "21.mp3",
+          "embedding_count": 3,
+          "speech_seconds": 14.936
+        }
+      ]
+    },
+    {
+      "global_speaker_id": "GLOBAL_SPEAKER_044",
+      "member_count": 1,
+      "source_files": [
+        "21.mp3"
+      ],
+      "min_internal_similarity": null,
+      "mean_internal_similarity": null,
+      "members": [
+        {
+          "speaker_id": "21_SPEAKER_09",
+          "source_file": "21.mp3",
+          "embedding_count": 21,
+          "speech_seconds": 102.753
+        }
+      ]
+    },
+    {
+      "global_speaker_id": "GLOBAL_SPEAKER_045",
+      "member_count": 1,
+      "source_files": [
+        "21.mp3"
+      ],
+      "min_internal_similarity": null,
+      "mean_internal_similarity": null,
+      "members": [
+        {
+          "speaker_id": "21_SPEAKER_10",
+          "source_file": "21.mp3",
+          "embedding_count": 10,
+          "speech_seconds": 50.0
+        }
+      ]
+    },
+    {
+      "global_speaker_id": "GLOBAL_SPEAKER_046",
+      "member_count": 1,
+      "source_files": [
+        "21.mp3"
+      ],
+      "min_internal_similarity": null,
+      "mean_internal_similarity": null,
+      "members": [
+        {
+          "speaker_id": "21_SPEAKER_11",
+          "source_file": "21.mp3",
+          "embedding_count": 32,
+          "speech_seconds": 157.931
+        }
+      ]
+    },
+    {
+      "global_speaker_id": "GLOBAL_SPEAKER_047",
+      "member_count": 1,
+      "source_files": [
+        "2.m4a"
+      ],
+      "min_internal_similarity": null,
+      "mean_internal_similarity": null,
+      "members": [
+        {
+          "speaker_id": "2_SPEAKER_00",
+          "source_file": "2.m4a",
+          "embedding_count": 28,
+          "speech_seconds": 140.0
+        }
+      ]
+    },
+    {
+      "global_speaker_id": "GLOBAL_SPEAKER_048",
+      "member_count": 1,
+      "source_files": [
+        "2.m4a"
+      ],
+      "min_internal_similarity": null,
+      "mean_internal_similarity": null,
+      "members": [
+        {
+          "speaker_id": "2_SPEAKER_02",
+          "source_file": "2.m4a",
+          "embedding_count": 27,
+          "speech_seconds": 135.0
+        }
+      ]
+    },
+    {
+      "global_speaker_id": "GLOBAL_SPEAKER_049",
+      "member_count": 1,
+      "source_files": [
+        "2.m4a"
+      ],
+      "min_internal_similarity": null,
+      "mean_internal_similarity": null,
+      "members": [
+        {
+          "speaker_id": "2_SPEAKER_03",
+          "source_file": "2.m4a",
+          "embedding_count": 39,
+          "speech_seconds": 194.947
+        }
+      ]
+    },
+    {
+      "global_speaker_id": "GLOBAL_SPEAKER_050",
+      "member_count": 1,
+      "source_files": [
+        "3.m4a"
+      ],
+      "min_internal_similarity": null,
+      "mean_internal_similarity": null,
+      "members": [
+        {
+          "speaker_id": "3_SPEAKER_00",
+          "source_file": "3.m4a",
+          "embedding_count": 43,
+          "speech_seconds": 215.0
+        }
+      ]
+    },
+    {
+      "global_speaker_id": "GLOBAL_SPEAKER_051",
+      "member_count": 1,
+      "source_files": [
+        "3.m4a"
+      ],
+      "min_internal_similarity": null,
+      "mean_internal_similarity": null,
+      "members": [
+        {
+          "speaker_id": "3_SPEAKER_01",
+          "source_file": "3.m4a",
+          "embedding_count": 44,
+          "speech_seconds": 220.0
+        }
+      ]
+    },
+    {
+      "global_speaker_id": "GLOBAL_SPEAKER_052",
+      "member_count": 1,
+      "source_files": [
+        "3.m4a"
+      ],
+      "min_internal_similarity": null,
+      "mean_internal_similarity": null,
+      "members": [
+        {
+          "speaker_id": "3_SPEAKER_02",
+          "source_file": "3.m4a",
+          "embedding_count": 54,
+          "speech_seconds": 267.585
+        }
+      ]
+    },
+    {
+      "global_speaker_id": "GLOBAL_SPEAKER_053",
+      "member_count": 1,
+      "source_files": [
+        "3.m4a"
+      ],
+      "min_internal_similarity": null,
+      "mean_internal_similarity": null,
+      "members": [
+        {
+          "speaker_id": "3_SPEAKER_03",
+          "source_file": "3.m4a",
+          "embedding_count": 33,
+          "speech_seconds": 165.0
+        }
+      ]
+    },
+    {
+      "global_speaker_id": "GLOBAL_SPEAKER_054",
+      "member_count": 1,
+      "source_files": [
+        "4.m4a"
+      ],
+      "min_internal_similarity": null,
+      "mean_internal_similarity": null,
+      "members": [
+        {
+          "speaker_id": "4_SPEAKER_00",
+          "source_file": "4.m4a",
+          "embedding_count": 15,
+          "speech_seconds": 74.637
+        }
+      ]
+    },
+    {
+      "global_speaker_id": "GLOBAL_SPEAKER_055",
+      "member_count": 1,
+      "source_files": [
+        "4.m4a"
+      ],
+      "min_internal_similarity": null,
+      "mean_internal_similarity": null,
+      "members": [
+        {
+          "speaker_id": "4_SPEAKER_01",
+          "source_file": "4.m4a",
+          "embedding_count": 33,
+          "speech_seconds": 165.0
+        }
+      ]
+    },
+    {
+      "global_speaker_id": "GLOBAL_SPEAKER_056",
+      "member_count": 1,
+      "source_files": [
+        "4.m4a"
+      ],
+      "min_internal_similarity": null,
+      "mean_internal_similarity": null,
+      "members": [
+        {
+          "speaker_id": "4_SPEAKER_02",
+          "source_file": "4.m4a",
+          "embedding_count": 46,
+          "speech_seconds": 230.0
+        }
+      ]
+    },
+    {
+      "global_speaker_id": "GLOBAL_SPEAKER_057",
+      "member_count": 1,
+      "source_files": [
+        "5.m4a"
+      ],
+      "min_internal_similarity": null,
+      "mean_internal_similarity": null,
+      "members": [
+        {
+          "speaker_id": "5_SPEAKER_00",
+          "source_file": "5.m4a",
+          "embedding_count": 5,
+          "speech_seconds": 25.0
+        }
+      ]
+    },
+    {
+      "global_speaker_id": "GLOBAL_SPEAKER_058",
+      "member_count": 1,
+      "source_files": [
+        "5.m4a"
+      ],
+      "min_internal_similarity": null,
+      "mean_internal_similarity": null,
+      "members": [
+        {
+          "speaker_id": "5_SPEAKER_01",
+          "source_file": "5.m4a",
+          "embedding_count": 4,
+          "speech_seconds": 20.0
+        }
+      ]
+    },
+    {
+      "global_speaker_id": "GLOBAL_SPEAKER_059",
+      "member_count": 1,
+      "source_files": [
+        "5.m4a"
+      ],
+      "min_internal_similarity": null,
+      "mean_internal_similarity": null,
+      "members": [
+        {
+          "speaker_id": "5_SPEAKER_02",
+          "source_file": "5.m4a",
+          "embedding_count": 21,
+          "speech_seconds": 105.0
+        }
+      ]
+    },
+    {
+      "global_speaker_id": "GLOBAL_SPEAKER_060",
+      "member_count": 1,
+      "source_files": [
+        "5.m4a"
+      ],
+      "min_internal_similarity": null,
+      "mean_internal_similarity": null,
+      "members": [
+        {
+          "speaker_id": "5_SPEAKER_03",
+          "source_file": "5.m4a",
+          "embedding_count": 13,
+          "speech_seconds": 65.0
+        }
+      ]
+    },
+    {
+      "global_speaker_id": "GLOBAL_SPEAKER_061",
+      "member_count": 1,
+      "source_files": [
+        "5.m4a"
+      ],
+      "min_internal_similarity": null,
+      "mean_internal_similarity": null,
+      "members": [
+        {
+          "speaker_id": "5_SPEAKER_06",
+          "source_file": "5.m4a",
+          "embedding_count": 5,
+          "speech_seconds": 24.144
+        }
+      ]
+    },
+    {
+      "global_speaker_id": "GLOBAL_SPEAKER_062",
+      "member_count": 3,
+      "source_files": [
+        "6.m4a",
+        "7.m4a",
+        "8.m4a"
+      ],
+      "min_internal_similarity": 0.93292,
+      "mean_internal_similarity": 0.939716,
+      "members": [
+        {
+          "speaker_id": "6_SPEAKER_00",
+          "source_file": "6.m4a",
+          "embedding_count": 51,
+          "speech_seconds": 255.0
+        },
+        {
+          "speaker_id": "7_SPEAKER_03",
+          "source_file": "7.m4a",
+          "embedding_count": 54,
+          "speech_seconds": 270.0
+        },
+        {
+          "speaker_id": "8_SPEAKER_01",
+          "source_file": "8.m4a",
+          "embedding_count": 48,
+          "speech_seconds": 239.831
+        }
+      ]
+    },
+    {
+      "global_speaker_id": "GLOBAL_SPEAKER_063",
+      "member_count": 3,
+      "source_files": [
+        "6.m4a",
+        "7.m4a",
+        "8.m4a"
+      ],
+      "min_internal_similarity": 0.904712,
+      "mean_internal_similarity": 0.919722,
+      "members": [
+        {
+          "speaker_id": "6_SPEAKER_01",
+          "source_file": "6.m4a",
+          "embedding_count": 126,
+          "speech_seconds": 630.0
+        },
+        {
+          "speaker_id": "7_SPEAKER_00",
+          "source_file": "7.m4a",
+          "embedding_count": 63,
+          "speech_seconds": 314.959
+        },
+        {
+          "speaker_id": "8_SPEAKER_00",
+          "source_file": "8.m4a",
+          "embedding_count": 84,
+          "speech_seconds": 420.0
+        }
+      ]
+    },
+    {
+      "global_speaker_id": "GLOBAL_SPEAKER_064",
+      "member_count": 1,
+      "source_files": [
+        "7.m4a"
+      ],
+      "min_internal_similarity": null,
+      "mean_internal_similarity": null,
+      "members": [
+        {
+          "speaker_id": "7_SPEAKER_01",
+          "source_file": "7.m4a",
+          "embedding_count": 1,
+          "speech_seconds": 5.0
+        }
+      ]
+    },
+    {
+      "global_speaker_id": "GLOBAL_SPEAKER_065",
+      "member_count": 1,
+      "source_files": [
+        "7.m4a"
+      ],
+      "min_internal_similarity": null,
+      "mean_internal_similarity": null,
+      "members": [
+        {
+          "speaker_id": "7_SPEAKER_02",
+          "source_file": "7.m4a",
+          "embedding_count": 12,
+          "speech_seconds": 59.467
+        }
+      ]
+    },
+    {
+      "global_speaker_id": "GLOBAL_SPEAKER_066",
+      "member_count": 1,
+      "source_files": [
+        "9.m4a"
+      ],
+      "min_internal_similarity": null,
+      "mean_internal_similarity": null,
+      "members": [
+        {
+          "speaker_id": "9_SPEAKER_00",
+          "source_file": "9.m4a",
+          "embedding_count": 6,
+          "speech_seconds": 30.0
+        }
+      ]
+    },
+    {
+      "global_speaker_id": "GLOBAL_SPEAKER_067",
+      "member_count": 1,
+      "source_files": [
+        "9.m4a"
+      ],
+      "min_internal_similarity": null,
+      "mean_internal_similarity": null,
+      "members": [
+        {
+          "speaker_id": "9_SPEAKER_01",
+          "source_file": "9.m4a",
+          "embedding_count": 43,
+          "speech_seconds": 215.0
+        }
+      ],
+      "review_status": "uncertain_manual_split"
+    },
+    {
+      "global_speaker_id": "GLOBAL_SPEAKER_068",
+      "member_count": 1,
+      "source_files": [
+        "5.m4a"
+      ],
+      "min_internal_similarity": null,
+      "mean_internal_similarity": null,
+      "members": [
+        {
+          "speaker_id": "5_SPEAKER_05",
+          "source_file": "5.m4a",
+          "embedding_count": 44,
+          "speech_seconds": 219.377
+        }
+      ],
+      "review_status": "uncertain_manual_split"
+    }
+  ],
+  "manual_review_decisions": [
+    {
+      "original_global_id": "GLOBAL_SPEAKER_004",
+      "separated_speaker": "9_SPEAKER_01",
+      "new_global_id": "GLOBAL_SPEAKER_067",
+      "decision": "uncertain_split"
+    },
+    {
+      "original_global_id": "GLOBAL_SPEAKER_013",
+      "separated_speaker": "5_SPEAKER_05",
+      "new_global_id": "GLOBAL_SPEAKER_068",
+      "decision": "uncertain_split"
+    }
+  ]
+}
