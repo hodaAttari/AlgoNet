@@ -1,0 +1,5 @@
+﻿global_speaker_id,file_count,source_files,total_words,mapping_speech_seconds,exclusive_speech_seconds,exclusive_turn_count
+GLOBAL_SPEAKER_014,3,15.m4a; 2.m4a; 5.m4a,1685,936.02,938.94,450
+GLOBAL_SPEAKER_062,3,6.m4a; 7.m4a; 8.m4a,1931,764.83,768.03,281
+GLOBAL_SPEAKER_063,3,6.m4a; 7.m4a; 8.m4a,3048,1364.96,1365.94,453
+GLOBAL_SPEAKER_005,2,11.m4a; 9.m4a,466,207.83,208.11,77
