@@ -1,0 +1,9 @@
+numpy
+pandas
+scipy
+scikit-learn
+matplotlib
+jiwer==4.0.0
+pyannote.metrics
+streamlit
+pytest
